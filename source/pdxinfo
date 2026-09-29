@@ -1,9 +1,10 @@
 name=HEXA
 author=rae
-description=Board the helm of Starship HEXA, and conquer the universe the only way you know how: shapes.
+description_en=Board the helm of Starship HEXA, and conquer the universe the only way you know how: shapes.
+description_jp=宇宙船HEXAは全宇宙を乗っ取ろうとしているが・・・武器はたった一つ：形。
 bundleID=wtf.rae.hexa
-version=2.3.1
-buildNumber=2204
+version=2.3.2
+buildNumber=2207
 imagePath=images/system
-launchSoundPath=audio/sfx/select
-menuTitleFont=System/Fonts/Roobert-20-Medium-extended
+launchSoundPath=audio/sfx/launch
+menuTitleFont=fonts/slideroobertslide

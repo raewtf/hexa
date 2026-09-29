@@ -640,7 +640,7 @@ function game:init(...)
 		if vars.missioncomplete then
 			assets.mission_complete:draw(0, 0)
 		end
-		assets.modal:draw(0, vars.anim_modal.value)
+		assets.modal:draw(0, floor(vars.anim_modal.value / 2) * 2)
 	end
 
 	sprites.canvas = classes.game_canvas()
@@ -950,9 +950,9 @@ function game:hexa(temp1, temp2, temp3, temp4, temp5, temp6)
 				if save.sfx then
 					local random = randInt(1, 10000)
 					if random == 1 then
-						assets.sfx_vine:play()
+						playsound(assets.sfx_vine)
 					else
-						assets.sfx_hexa:play()
+						playsound(assets.sfx_hexa)
 					end
 				end
 			end

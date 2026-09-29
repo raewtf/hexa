@@ -823,9 +823,9 @@ function mission_command:init(...)
 	pd.keyboard.keyboardWillHideCallback = function(ok)
 		if save.sfx then
 			if ok then
-				assets.sfx_select:play()
+				playsound(assets.sfx_select)
 			else
-				assets.sfx_back:play()
+				playsound(assets.sfx_back)
 			end
 		end
 		if vars.keyboard == 'seed' then
