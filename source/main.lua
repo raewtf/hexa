@@ -66,24 +66,24 @@ function savecheck()
     if save.music ~= nil then
 		if type(save.music) == 'boolean' then
 			if save.music then
-				save.music = 5
+				save.music = 3
 			else
 				save.music = 0
 			end
 		end
 	else
-		save.music = 5
+		save.music = 3
 	end
 	if save.sfx ~= nil then
 		if type(save.sfx) == 'boolean' then
 			if save.sfx then
-				save.sfx = 5
+				save.sfx = 3
 			else
 				save.sfx = 0
 			end
 		end
 	else
-		save.sfx = 5
+		save.sfx = 3
 	end
 
 	if save.lang == nil then save.lang = 'system' end
